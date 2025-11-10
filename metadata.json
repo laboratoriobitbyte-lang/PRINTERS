@@ -1,0 +1,5 @@
+{
+  "name": "Portal de Análise de Impressoras Rick & Morty",
+  "description": "Um sistema com tema Rick & Morty para gerar e gerenciar análises técnicas de impressoras usando a API Gemini, com ações rápidas para diagnósticos comuns.",
+  "requestFramePermissions": []
+}
